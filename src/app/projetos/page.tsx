@@ -82,8 +82,6 @@ export default function Projetos() {
           <AnimatePresence mode="wait">
             {projetosFiltrados.map((projeto) => {
               const primaryTech = projeto.tecnologias?.[0] || 'default';
-
-              // TIPAGEM SEGURA PARA ÍCONES
               const ProjectIcon: ElementType = techIcons[
                 primaryTech as keyof typeof techIcons
               ] || techIcons.default;
