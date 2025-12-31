@@ -74,7 +74,7 @@ export default function Curriculo() {
               empresa="Vittal Web"
               duracao="5 Meses"
               descricao="Atuei em uma empresa de automação e desenvolvimento de sistemas, com foco na criação de fluxos automatizados utilizando a plataforma n8n, integração de APIs de diferentes serviços e desenvolvimento de dashboards interativos para visualização e análise de dados."
-              tecnologias={["JavaScript", "TS", "MySQL", "HTML", "Css", "N8N", "Supabase"]}
+              tecnologias={["JavaScript", "TS", "MySQL", "HTML", "Css", "N8N", "Supabase", "Linux(Servidores Vps)"]}
             />
             <CardExperiencia
               titulo="Desenvolvedor Web Júnior"
