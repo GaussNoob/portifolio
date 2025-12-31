@@ -69,6 +69,13 @@ export default function Curriculo() {
             <h2 className="text-2xl font-semibold">Experiência Profissional</h2>
           </div>
           <div className="space-y-6">
+             <CardExperiencia
+              titulo="Desenvolvedor Web Júnior"
+              empresa="Vittal Web"
+              duracao="5 Meses"
+              descricao="Atuei em uma empresa de automação e desenvolvimento de sistemas, com foco na criação de fluxos automatizados utilizando a plataforma n8n, integração de APIs de diferentes serviços e desenvolvimento de dashboards interativos para visualização e análise de dados."
+              tecnologias={["JavaScript", "TS", "MySQL", "HTML", "Css", "N8N", "Supabase"]}
+            />
             <CardExperiencia
               titulo="Desenvolvedor Web Júnior"
               empresa="Teiú Indústria e Comércio Ltda"
